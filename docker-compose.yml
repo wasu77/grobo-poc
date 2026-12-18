@@ -1,0 +1,14 @@
+# Lokalny Postgres do developmentu.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: grobo
+      POSTGRES_PASSWORD: grobo
+      POSTGRES_DB: grobo
+    ports:
+      - "5432:5432"
+    volumes:
+      - grobo-db:/var/lib/postgresql/data
+volumes:
+  grobo-db:
